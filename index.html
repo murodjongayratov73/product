@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>document</title>
+    <link rel="stylesheet" href="stayl.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo">LDEVS ADMIN</div>
+        <ul class="menu">
+            <li>Dashboard</li>
+            <li>Products</li>
+            <li>Categories</li>
+            <li>Brands</li>
+            <li>Users</li>
+        </ul>
+    </aside>
+
+    <div class="main">
+
+        <header class="header">
+            <button class="toggle-btn" id="toggleBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24">
+                    <path d="M9 6l6 6-6 6"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <input type="text" id="search" placeholder="Search product...">
+        </header>
+
+        <div class="loader">
+            <div class="spinner"></div>
+        </div>
+
+        <div class="box"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
